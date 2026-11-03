@@ -29,7 +29,7 @@ function App() {
       <button onClick={() => setColor('purple')}>Purple</button> */}
 
 
-      <button type="button" class="btn btn-primary"  onClick={() => setColor('blue')}>Blue</button>
+<button type="button" class="btn btn-primary"  onClick={() => setColor('blue')}>Blue</button>
 <button type="button" class="btn btn-secondary" onClick={() => setColor('grey')}>Grey</button>
 <button type="button" class="btn btn-success" onClick={() => setColor('green')}>Green</button>
 <button type="button" class="btn btn-danger" onClick={() => setColor('red')}>Red</button>
